@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "current_season": "m-9",
+  "updated_at": "2026-12-12 23:46",
+  "created_at_tz": "UTC+8",
+  "datasets": {
+    "double_m-9": {
+      "file": "data/rankings_double_m-9.json",
+      "season_id": "m-9",
+      "battle_type": "double",
+      "created_at": "2026-12-12 19:03",
+      "created_at_tz": "UTC+8",
+      "total_ranked": 288,
+      "detailed_count": 288
+    },
+    "single_m-9": {
+      "file": "data/rankings_single_m-9.json",
+      "season_id": "m-9",
+      "battle_type": "single",
+      "created_at": "2026-12-12 19:03",
+      "created_at_tz": "UTC+8",
+      "total_ranked": 288,
+      "detailed_count": 288
+    }
+  }
+}
