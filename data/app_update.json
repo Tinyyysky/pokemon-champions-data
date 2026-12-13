@@ -1,0 +1,13 @@
+{
+  "versionCode": 6,
+  "versionName": "2.3.0",
+  "releasedAt": "2026-12-13 14:14",
+  "force": false,
+  "changelog": "v2.3.0：全图鉴立绘与道具图标100%内置离线打包、校对冠军宝可梦(288只+对应Mega)与道具池、新增30个对战规则图鉴(含明确禁用细则)、排行榜默认3列完整地区形态命名、计算器队伍/预设默认折叠并支持整队载入、VGC选手战绩Record与正六边形太晶图标、速度线特性格式与自定义TOP、修复AI流式null输出并增加顶栏模糊效果",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.3.0/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.3.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.3.0/PokemonChampionsNative.apk"
+  ],
+  "sha256": "45769d289c2a252a9eb872564e27669b12ed50eb519b59bdafda79463a2a214f"
+}
