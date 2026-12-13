@@ -1,13 +1,13 @@
 {
-  "versionCode": 10,
-  "versionName": "2.4.3",
-  "releasedAt": "2026-12-13 17:45",
+  "versionCode": 11,
+  "versionName": "2.4.4",
+  "releasedAt": "2026-12-13 18:25",
   "force": false,
-  "changelog": "1. 同步计算器冠军道具池与道具百科一致（补全剧毒宝珠、火焰宝珠、突击背心、讲究头带/眼镜、弱点保险等 175 项）\n2. 设置新增「道具池选择范围」（默认冠军道具池 / 无限制），计算器与队伍配置选道具统一生效\n3. 计算器佩戴剧毒宝珠/火焰宝珠时自动触发对应剧毒/灼伤状态（尊重属性与免疫特性），中毒激升猫鼬斩等宝可梦可自动计算完整加伤",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.3/PokemonChampionsNative.apk",
+  "changelog": "1. 修复《宝可梦冠军》伤害计算核心特性倍率与机制：中毒激升改强为 2.0×（保留 gen<10 隔离）、补齐火焰鬃毛 1.5× 火系加成、鳗鳗高升浮空免疫、特级出场特攻 +1 与正确中文译名、贯穿钻/无形拳仅限接触类招式穿守住 25% 伤害、超级日光自身水属性招式减半\n2. 修正计算器苹果酸降特防阶数（-2→-1），补全 13 个冠军版数值/PP 调整招式（掷锚、电喙、鳃咬、齿轮飞盘、龙锤、觉醒之舞、三连钻、金属爪切割类、归无之光等）\n3. 同步特性与技能图鉴/词典冠军版说明与数值（引火超级进化保留、无形拳穿守住 25%、治愈之心 50%、冷冻干燥移除 10% 冰冻、致命针刺 30%、盐腌 1/16 与水钢 1/8、喝牛奶可治疗队友等）",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.4/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.3/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.3/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.4/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.4/PokemonChampionsNative.apk"
   ],
-  "sha256": "dde13f07df3db914dd6977818ddde12bfb907229c70e574185e5538fbfbb67eb"
+  "sha256": "2a1f87a85fdf74972a468d87357b2605a17e2937b65040841f1349365c7e89e8"
 }
