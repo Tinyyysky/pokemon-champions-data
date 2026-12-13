@@ -1,13 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "2.4.2",
-  "releasedAt": "2026-12-13 17:32",
+  "versionCode": 10,
+  "versionName": "2.4.3",
+  "releasedAt": "2026-12-13 17:45",
   "force": false,
-  "changelog": "1. 排行榜详情与全图鉴详情右上角改为统一圆形玻璃图标按钮，排行榜算伤改为右上角紧凑下拉菜单\n2. 修复花叶蒂（永恒之花）在排行榜与详情页立绘错误显示为普通红花形态的问题\n3. 队伍详情与整队预览中的性格与 SP 分配改为清晰两行展示\n4. 对战规则详情的可用宝可梦与道具列表搜索栏右侧新增「筛选」面板",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.2/PokemonChampionsNative.apk",
+  "changelog": "1. 同步计算器冠军道具池与道具百科一致（补全剧毒宝珠、火焰宝珠、突击背心、讲究头带/眼镜、弱点保险等 175 项）\n2. 设置新增「道具池选择范围」（默认冠军道具池 / 无限制），计算器与队伍配置选道具统一生效\n3. 计算器佩戴剧毒宝珠/火焰宝珠时自动触发对应剧毒/灼伤状态（尊重属性与免疫特性），中毒激升猫鼬斩等宝可梦可自动计算完整加伤",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.3/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.2/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.2/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.3/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.3/PokemonChampionsNative.apk"
   ],
-  "sha256": "d01ef61b38909a29486cb59fa4d6ed41c94592e44721f8ac71d4e2da61522bdf"
+  "sha256": "dde13f07df3db914dd6977818ddde12bfb907229c70e574185e5538fbfbb67eb"
 }
