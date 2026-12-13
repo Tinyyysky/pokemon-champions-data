@@ -1,13 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "2.4.5",
-  "releasedAt": "2026-12-13 19:13",
+  "versionCode": 13,
+  "versionName": "2.4.6",
+  "releasedAt": "2026-12-13 19:44",
   "force": false,
-  "changelog": "1. 应用正式定名「顺风冠军宝」，更换全新无缝自适应桌面图标，并在应用设置中新增「关于作者（B站：皮皮灭）」点击直达 B站主页\n2. 全应用 22 处搜索框与选择器新增「拼音首字母」检索（含多音字支持，设置默认开启，可随时切回英文搜索）\n3. 修复规则可用宝可梦池：全规则移除小智版甲贺忍蛙，翻译并仅自冠军规则 M-D 起开放甲贺忍蛙（牵绊变身），消除永恒之花/Z-A 超级进化等跨世代形态泄漏\n4. 补全 Gen 9 朱紫（Reg A–J，新增 Reg J）与 Gen 8 剑盾（Series 1–13，补齐 S3/S4/S7/S8/S9/S11 及修正 S6 16 只禁赛池），共计 35 套完整规则",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.5/PokemonChampionsNative.apk",
+  "changelog": "1. 计算器移除重复的旧静态 M-9 配置快照，快捷配置统一使用当前排行榜实时生成的「双打第1配置」与「单打第1配置」（同时保留不重复的特色配招）\n2. 同步修复计算器形态切回与我的队伍添加宝可梦时的默认配置读取，改为优先使用实时排位配置",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.6/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.5/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.5/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.6/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.6/PokemonChampionsNative.apk"
   ],
-  "sha256": "7a7244fddf8cbf59c435389ef66f5910158794050d38fb1177c2ed9b8627a175"
+  "sha256": "6140f32fe88045c12926ea6f6a14dec47f4f6c33b25b23a94d431fbf33b3bad0"
 }
