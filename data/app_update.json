@@ -1,13 +1,13 @@
 {
-  "versionCode": 14,
-  "versionName": "2.5.0",
-  "releasedAt": "2026-12-13 21:52",
+  "versionCode": 15,
+  "versionName": "2.5.1",
+  "releasedAt": "2026-12-13 22:57",
   "force": false,
-  "changelog": "1. 宝可梦全图鉴补全苍响（剑之王）、藏玛然特（盾之王）、太乐巴戈斯（太晶/星晶形态）等战斗形态与本地立绘；新增世代/分类（超级进化、地区形态、一级神）/双属性多选筛选与正倒序排序\n2. 全应用升级统一视觉与筛选体验：新增「跟随系统 / 浅色 / 深色」三段式主题切换、统一搜索栏与折叠筛选抽屉、筛选自动回顶与一键返回顶部按钮、列表下拉刷新与 120Hz 弹性按压反馈\n3. 速度线 × 我的队伍全面联动：支持同榜对照我方队伍 Lv.50 实速（含超级进化与讲究围巾 ×1.5）、我方顺风 ×2 与一键设基准；队伍详情新增「测速线」快捷直达，并规范化宝可梦形态命名\n4. 伤害计算器精简顶部栏并新增横向滑动切换我方/对手，伤害详情面板新增「分享图」一键生成主题算伤结果图卡片",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.0/PokemonChampionsNative.apk",
+  "changelog": "1. 修复排行榜与 VGC 列表下拉刷新控件未裁切且可能一直停留在顶部的问题\n2. 调整首页顶栏布局：排行榜标题改为「宝可梦使用率」，我的页面移除「竞技场中心」并改为展示应用图标与名称\n3. 重构「VGC 分享队伍库」（保留「VGC 全球赛事库」不变）：接入 VGCPastes 与 Victory Road 双数据源，收录 1066 支队伍、M-D/M-C 等租用码与视频/战报讲解链接，并支持 Champions SP 精准识别与一键导入「我的队伍」",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.1/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.1/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.1/PokemonChampionsNative.apk"
   ],
-  "sha256": "aad011b6c6aad6efddbf120aa2d7bff1f4d29597fa02e5bec3e7b7ba8713a9a7"
+  "sha256": "b0b14c8a0699db5668d0187333a1238cdfd1b56fc5b0ef16b863adc3ecd24d5b"
 }
