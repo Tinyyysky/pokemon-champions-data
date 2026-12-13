@@ -1,13 +1,13 @@
 {
-  "versionCode": 8,
-  "versionName": "2.4.1",
-  "releasedAt": "2026-12-13 17:04",
+  "versionCode": 9,
+  "versionName": "2.4.2",
+  "releasedAt": "2026-12-13 17:32",
   "force": false,
-  "changelog": "1. 修复应用更新检测受 jsDelivr 缓存延迟影响的问题，改为并发多源取最新版本号\n2. 全面重设切换栏样式，采用等宽全填充平滑滑动浮块，告别不对称留白\n3. 修复朱紫 Reg H 等规则池偶现副传说/悖谬宝可梦（如武道熊师、破空焰）的问题\n4. 修正各规则「禁止」语义，宝可梦冠军不再将未实装神幻或后赛季池列为禁止",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.1/PokemonChampionsNative.apk",
+  "changelog": "1. 排行榜详情与全图鉴详情右上角改为统一圆形玻璃图标按钮，排行榜算伤改为右上角紧凑下拉菜单\n2. 修复花叶蒂（永恒之花）在排行榜与详情页立绘错误显示为普通红花形态的问题\n3. 队伍详情与整队预览中的性格与 SP 分配改为清晰两行展示\n4. 对战规则详情的可用宝可梦与道具列表搜索栏右侧新增「筛选」面板",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.2/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.1/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.1/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.2/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.2/PokemonChampionsNative.apk"
   ],
-  "sha256": "d24fef157bf3458c57369a79798c3e7f77a3c310365f8d0981196ce4f86898b5"
+  "sha256": "d01ef61b38909a29486cb59fa4d6ed41c94592e44721f8ac71d4e2da61522bdf"
 }
