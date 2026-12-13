@@ -1,13 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "2.3.0",
-  "releasedAt": "2026-12-13 14:14",
+  "versionCode": 7,
+  "versionName": "2.4.0",
+  "releasedAt": "2026-12-13 16:27",
   "force": false,
-  "changelog": "v2.3.0：全图鉴立绘与道具图标100%内置离线打包、校对冠军宝可梦(288只+对应Mega)与道具池、新增30个对战规则图鉴(含明确禁用细则)、排行榜默认3列完整地区形态命名、计算器队伍/预设默认折叠并支持整队载入、VGC选手战绩Record与正六边形太晶图标、速度线特性格式与自定义TOP、修复AI流式null输出并增加顶栏模糊效果",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.3.0/PokemonChampionsNative.apk",
+  "changelog": "1. 队伍列表外置「盲点」检测按钮，队内同步整队预览排版、改为紧凑算伤菜单且点击立绘跳排行榜详情\n2. 计算器同步当前赛季排行榜第一配置（修复席多蓝恩腰木果等快捷配置），特性置顶本宝可梦自带特性，仅携带巨剑突击时显示「巨剑突击后」\n3. 全世代可学池对齐「最新主世代 ∪ 冠军池」，补全闪电猛冲等招式精确倍率数值\n4. 排行榜详情 ↔ 图鉴详情双向一键跳转，去除图鉴抗性内蓝框，克制表查询区增加分割线，规则文案精简\n5. AI 对话支持 Showdown 配置卡片/原文本切换与一键导入、多条算伤折叠与防抖流式滚动",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.3.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.3.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "45769d289c2a252a9eb872564e27669b12ed50eb519b59bdafda79463a2a214f"
+  "sha256": "3a400171ca0620223519853a13baf0ad5c494d79f854ac7dc303d0ffa5fa1f9e"
 }
