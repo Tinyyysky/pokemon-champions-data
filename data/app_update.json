@@ -1,13 +1,13 @@
 {
-  "versionCode": 13,
-  "versionName": "2.4.6",
-  "releasedAt": "2026-12-13 19:44",
+  "versionCode": 14,
+  "versionName": "2.5.0",
+  "releasedAt": "2026-12-13 21:52",
   "force": false,
-  "changelog": "1. 计算器移除重复的旧静态 M-9 配置快照，快捷配置统一使用当前排行榜实时生成的「双打第1配置」与「单打第1配置」（同时保留不重复的特色配招）\n2. 同步修复计算器形态切回与我的队伍添加宝可梦时的默认配置读取，改为优先使用实时排位配置",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.6/PokemonChampionsNative.apk",
+  "changelog": "1. 宝可梦全图鉴补全苍响（剑之王）、藏玛然特（盾之王）、太乐巴戈斯（太晶/星晶形态）等战斗形态与本地立绘；新增世代/分类（超级进化、地区形态、一级神）/双属性多选筛选与正倒序排序\n2. 全应用升级统一视觉与筛选体验：新增「跟随系统 / 浅色 / 深色」三段式主题切换、统一搜索栏与折叠筛选抽屉、筛选自动回顶与一键返回顶部按钮、列表下拉刷新与 120Hz 弹性按压反馈\n3. 速度线 × 我的队伍全面联动：支持同榜对照我方队伍 Lv.50 实速（含超级进化与讲究围巾 ×1.5）、我方顺风 ×2 与一键设基准；队伍详情新增「测速线」快捷直达，并规范化宝可梦形态命名\n4. 伤害计算器精简顶部栏并新增横向滑动切换我方/对手，伤害详情面板新增「分享图」一键生成主题算伤结果图卡片",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.6/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.4.6/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "6140f32fe88045c12926ea6f6a14dec47f4f6c33b25b23a94d431fbf33b3bad0"
+  "sha256": "aad011b6c6aad6efddbf120aa2d7bff1f4d29597fa02e5bec3e7b7ba8713a9a7"
 }
