@@ -1,13 +1,13 @@
 {
-  "versionCode": 21,
-  "versionName": "2.5.7",
-  "releasedAt": "2026-12-14 19:32",
+  "versionCode": 22,
+  "versionName": "2.5.8",
+  "releasedAt": "2026-12-14 21:26",
   "force": false,
-  "changelog": "1. 优化技能图鉴、特性图鉴与道具图鉴卡片设计：移除左侧竖向色条并取消特性/招式/道具详情页多余的「冠军」标签，全世代特性筛选新增「冠军收录」（全部/冠军存在/冠军不存在）；道具图鉴升级为无彩色干扰的高对比度卡片\n2. 修复 Victory Road 规则 M-B 误收录朱紫旧模板队伍的问题，并同步至云端分享队伍库\n3. 排行榜详情点击「常用道具」直跳对应道具图鉴详情页；排行榜默认紧凑排列开关恢复柔和未点亮态\n4. 我的队伍编辑宝可梦选择招式时与计算器同步：支持按「全部/物理/特殊/变化/先制」筛选并按威力降序排列\n5. 精简全应用顶栏与空状态冗余文案，完善 120Hz 弹性按压、展开过渡、排序图标旋转及全页面透明小白条边缘适配",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.7/PokemonChampionsNative.apk",
+  "changelog": "1. 修复道具图鉴卡片右侧箭头未靠右对齐问题\n2. 修复队伍详情、整队预览与 VGC 队伍页特性/道具换行及纵向不对齐问题，特性与道具固定双栏排布\n3. 全端重构横向切换栏（世代技能池、招式分类、规则、赛制、速度线队伍、超级进化形态切换），统一为液态玻璃高亮胶囊条并升级筛选标签动效\n4. 新增详情页 Mega 形态切换过渡动画、属性抗性面板弹簧展开及规则页标签平滑过渡",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.8/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.7/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.7/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.8/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.8/PokemonChampionsNative.apk"
   ],
-  "sha256": "44a72908292cb080944944293db8c99a15fb8770a9a5f59e9d59abb27ff6eb1e"
+  "sha256": "3cf6382368b89734856318ea48c8451b76e9b2bd4ee2a554"
 }
