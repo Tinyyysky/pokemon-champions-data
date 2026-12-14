@@ -1,13 +1,13 @@
 {
-  "versionCode": 15,
-  "versionName": "2.5.1",
-  "releasedAt": "2026-12-13 22:57",
+  "versionCode": 16,
+  "versionName": "2.5.2",
+  "releasedAt": "2026-12-14 11:24",
   "force": false,
-  "changelog": "1. 修复排行榜与 VGC 列表下拉刷新控件未裁切且可能一直停留在顶部的问题\n2. 调整首页顶栏布局：排行榜标题改为「宝可梦使用率」，我的页面移除「竞技场中心」并改为展示应用图标与名称\n3. 重构「VGC 分享队伍库」（保留「VGC 全球赛事库」不变）：接入 VGCPastes 与 Victory Road 双数据源，收录 1066 支队伍、M-D/M-C 等租用码与视频/战报讲解链接，并支持 Champions SP 精准识别与一键导入「我的队伍」",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.1/PokemonChampionsNative.apk",
+  "changelog": "1. 设置新增「宝可梦选择范围」（默认冠军池 / 全世代），切至全世代后可在计算器与我的队伍选用全世代宝可梦并进行完整伤害计算\n2. 我的队伍编辑器实数颜色与计算器完全对齐（性格+红/-绿、中性有分配蓝、0分配默认色）\n3. VGC 分享队伍库新增 MetaVGC 数据源（共收录 1126 支队伍），修复 Victory Road 2026 跨年赛季误标为 2027 与 2024 年朱紫 Reg F/G 分类，并防止旧缓存覆盖新数据\n4. 宝可梦全图鉴详情移除「冠军可用」标注；规则详情页新增冠军规则相比上个规则新增宝可梦与道具卡片及快捷筛选\n5. 设置页新增完整「数据来源」说明与任天堂/宝可梦版权「免责声明」",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.2/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.1/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.1/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.2/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.2/PokemonChampionsNative.apk"
   ],
-  "sha256": "b0b14c8a0699db5668d0187333a1238cdfd1b56fc5b0ef16b863adc3ecd24d5b"
+  "sha256": "55d7ac999f57d2debc85210b3d79af661ec0e8c78e33b68bd5b6e57d13c13662"
 }
