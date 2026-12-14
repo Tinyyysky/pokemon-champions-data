@@ -1,13 +1,13 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5.3",
-  "releasedAt": "2026-12-14 11:57",
+  "versionCode": 18,
+  "versionName": "2.5.4",
+  "releasedAt": "2026-12-14 12:07",
   "force": false,
-  "changelog": "1. 精简排行榜宝可梦详情页顶部副标题为「M-9 规则M-D 双打」格式\n2. 修复对战规则总览页「相比上个规则新增宝可梦」卡片在有/无形态副标题时的高度对齐问题",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.3/PokemonChampionsNative.apk",
+  "changelog": "1. 移除排行榜顶部时间旁的「共 xxx 只」冗余计数\n2. 补齐我的队伍「整队预览」点击特性跳转特性图鉴、点击招式跳转招式详情的交互\n3. 统一在我的队伍「整队预览」及 VGC 分享队伍 / 全球赛事队伍详情中点击宝可梦立绘跳转至对应排行榜使用率详情（未上榜则跳转全图鉴）",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.4/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.3/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.3/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.4/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.4/PokemonChampionsNative.apk"
   ],
-  "sha256": "46aef77b4e8b9565f092391984cb615ac0c3443888136ac7ae83400667b57a85"
+  "sha256": "c955ede0077ee836e7aef9485d9a0fbd1d1ce730bd2a6b63d1ac2c6cfc0f6b81"
 }
