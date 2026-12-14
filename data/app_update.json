@@ -1,0 +1,13 @@
+{
+  "versionCode": 20,
+  "versionName": "2.5.6",
+  "releasedAt": "2026-12-14 15:30",
+  "force": false,
+  "changelog": "1. 全面排查并修正道具图鉴：修复神兽专属道具（腐朽之剑/腐朽之盾/厄诡椪面具等）误标为超级石的问题，补全电气球、凸凸头盔等对战道具与树果具体数值并补齐离线图标\n2. 全面修复全世代技能图鉴：将 117 个「无法使用/建议忘记」占位描述还原为原有中文说明与具体数值，补齐 33 个超极巨招式中文效果，修复悔念剑、岩斧、水波刀、泡影的咏叹调、精神噪音等英文残留\n3. 技能图鉴精准区分「规则限定」（Z招式/极巨/超极巨/搭档专属）与「世代移除」（自第8/第9世代起移除，含无极光束），不再误标因宝可梦未过签而未登场的招式（如Ｖ热焰）\n4. VGC 分享队伍库新增可记忆的「极简」显示模式（仅展示顶部信息、紧凑租用码与 6 只宝可梦队列），并移除卡片外部的查看讲解按钮\n5. 精简应用设置页：移除排名涨跌开关及排位数据同步/恢复离线区块，优化搜索方式说明文案",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.6/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.6/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.6/PokemonChampionsNative.apk"
+  ],
+  "sha256": "c98e3de59b314c0c3182ab554e8558a6e8dbb630e8f21df8b63222a6b4f24335"
+}
