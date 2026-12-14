@@ -1,13 +1,13 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5.4",
-  "releasedAt": "2026-12-14 12:07",
+  "versionCode": 19,
+  "versionName": "2.5.5",
+  "releasedAt": "2026-12-14 13:47",
   "force": false,
-  "changelog": "1. 移除排行榜顶部时间旁的「共 xxx 只」冗余计数\n2. 补齐我的队伍「整队预览」点击特性跳转特性图鉴、点击招式跳转招式详情的交互\n3. 统一在我的队伍「整队预览」及 VGC 分享队伍 / 全球赛事队伍详情中点击宝可梦立绘跳转至对应排行榜使用率详情（未上榜则跳转全图鉴）",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.4/PokemonChampionsNative.apk",
+  "changelog": "1. VGC 分享队伍与全球赛事外部列表统一改用像素图（无像素图则回退立绘），修复超级具甲武者与超级席多蓝恩 2D 官方立绘映射\n2. VGC 分享队伍详情新增顶栏「6维」切换按钮，并将 SP/EV 分配调整为与整队预览一致的性格着色 +/- 展示\n3. 将「关于作者」「数据来源」「免责声明」收进设置底部的独立三级页面「关于与声明」\n4. 修复排行榜下拉刷新双转圈与从详情返回时列表跳回顶部的 Bug\n5. 统一将排行榜详情、图鉴详情与队伍预览右上角蓝底圆框按钮改为无色无框纯图标\n6. 速度线精简特性修改为紧凑概率胶囊（点击可查看详细条件），并修复我方队伍显示、去除设基准、超级进化点击跳转及按种族值排序逻辑",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.5/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.4/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.4/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.5/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.5/PokemonChampionsNative.apk"
   ],
-  "sha256": "c955ede0077ee836e7aef9485d9a0fbd1d1ce730bd2a6b63d1ac2c6cfc0f6b81"
+  "sha256": "04ab050a8efb2d5a356f471b299620446be3bc6c4aec07aa344d9d39cce482cf"
 }
