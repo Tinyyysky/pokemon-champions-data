@@ -1,0 +1,13 @@
+{
+  "versionCode": 22,
+  "versionName": "2.5.8",
+  "releasedAt": "2026-12-14 21:26",
+  "force": false,
+  "changelog": "1. 修复道具图鉴卡片右侧箭头未靠右对齐问题\n2. 修复队伍详情、整队预览与 VGC 队伍页特性/道具换行及纵向不对齐问题，特性与道具固定双栏排布\n3. 全端重构横向切换栏（世代技能池、招式分类、规则、赛制、速度线队伍、超级进化形态切换），统一为液态玻璃高亮胶囊条并升级筛选标签动效\n4. 新增详情页 Mega 形态切换过渡动画、属性抗性面板弹簧展开及规则页标签平滑过渡",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.8/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.8/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.8/PokemonChampionsNative.apk"
+  ],
+  "sha256": "3cf6382368b89734856318ea48c8451b76e9b2bd4ee2a554"
+}
