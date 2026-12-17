@@ -1,0 +1,13 @@
+{
+  "versionCode": 23,
+  "versionName": "2.5.9",
+  "releasedAt": "2026-12-17 17:08",
+  "force": false,
+  "changelog": "1. 优化排行榜、图鉴和详情页的宝可梦立绘、属性配色与排名标识\n2. 调整伤害计算器和队伍编辑器的能力点按钮，改善窄屏操作体验\n3. 优化「我的」、搜索和筛选界面，提升深色模式对比度，支持系统主题图标\n4. 排位数据同步时并行检查多个镜像，优先采用最新数据",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.9/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.9/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.5.9/PokemonChampionsNative.apk"
+  ],
+  "sha256": "9da3f9fe2ab942f5e5c6944e5f578094848c8180c392a54dd10826b436b98812"
+}
