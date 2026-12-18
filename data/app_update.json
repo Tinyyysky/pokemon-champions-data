@@ -1,13 +1,13 @@
 {
-  "versionCode": 24,
-  "versionName": "2.6.0",
-  "releasedAt": "2026-12-17 22:01",
+  "versionCode": 25,
+  "versionName": "2.7.0",
+  "releasedAt": "2026-12-18 09:15",
   "force": false,
-  "changelog": "1. 修复规则详情的搜索栏、筛选和结果列表重叠，补充切割、球／弹、接触等招式标签与组合筛选\n2. 底栏恢复液态玻璃效果，支持滑动切换，优化滚动和对话跟随\n3. 小图标换用高清 HOME 图标，缺少对应形态时显示高清立绘\n4. AI 关联当前赛季、规则和榜单，可查询历史排名并核对队伍准入\n5. 计算器自动触发出场天气和场地。可在设置中开启极巨化、超极巨化、Z 招式和太晶化算伤",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.6.0/PokemonChampionsNative.apk",
+  "changelog": "1. 新增术语图鉴，查询对战状态、能力倍率、性格、天气场地和招式优先度\n2. 按冠军规则修正切割、拳类等招式标签，只标不可被守住的招式\n3. 修正暗黑洞等回合制招式说明\n4. 保留超级米立龙三种姿势，优化队员长名称显示\n5. 规则、图鉴、榜单和计算器等支持左右滑动切换",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.7.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.6.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.6.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.7.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.7.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "a32959782c5535e8e6160a64bfd71682f28e00ab8ded6cbec732a91b5658e91a"
+  "sha256": "63afef26d4a89154b7fde73b962e23f5e5e125e3bffe22646b3b3668faf6f92f"
 }
