@@ -1,13 +1,13 @@
 {
-  "versionCode": 27,
-  "versionName": "2.9.0",
-  "releasedAt": "2026-12-20 21:51",
+  "versionCode": 28,
+  "versionName": "2.10.0",
+  "releasedAt": "2026-12-20 22:33",
   "force": false,
-  "changelog": "1. 历史排行榜可直接查看对应赛季、赛制和形态的使用详情，内置 167 份榜单、16,700 条上榜记录\n2. 展示当季招式、特性、道具、性格使用率和常见队友，朱紫另含太晶属性使用率。队友按原榜排序，可继续查看同季详情\n3. 朱紫第 1～3 赛季和剑盾第 1～8 赛季缺少性格分布，页面会明确提示\n4. 「我的」换用晴空蓝玻璃队伍卡，支持左右切队、点选队员预览立绘，重新设计 AI、速度线和图鉴入口",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.9.0/PokemonChampionsNative.apk",
+  "changelog": "1. 速度线支持按规则、赛季和单打或双打查询，收录冠军 M-1 至 M-9、朱紫 41 季、剑盾 35 季和日月 15 个 WCS 双打榜。点选宝可梦可查看当季使用详情。\n2. 按当季讲究围巾使用率计算速度，默认筛选高于 5% 的记录，调整阈值即时生效。保留规则全图鉴。\n3. 术语图鉴新增极巨化免疫和道具判定、威力换算表、33 种超极巨招式、17 种专属 Z 招式及 239 个变化招式的 Z 效果，补充太晶化伤害与属性互动。\n4. 关联条目默认收起，移除易误解的角标，说明先制防护在单打和双打中的作用。转换招式详情显示发动条件与威力说明。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.10.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.9.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.9.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.10.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.10.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "e6a0e571a8a50c5f0100827ff81ff29cd4f1999a9bc363b0ce6ced09eaa5aee7"
+  "sha256": "afdf727ca1f4ff568443b815c87fddf86ca161cbcbb7c35f552e1748229c69b8"
 }
