@@ -1,13 +1,13 @@
 {
-  "versionCode": 26,
-  "versionName": "2.8.0",
-  "releasedAt": "2026-12-18 15:01",
+  "versionCode": 27,
+  "versionName": "2.9.0",
+  "releasedAt": "2026-12-20 21:51",
   "force": false,
-  "changelog": "1. 在「查看规则」中新增历史排行榜，覆盖朱紫、剑盾及日月系列 28 个规则，离线查看 167 份赛季 TOP 100，支持搜索与跳转图鉴\n2. 规则对比展示新增和移出的宝可梦，速度线支持冠军、朱紫、剑盾 27 个规则\n3. 术语可跳转关联招式、特性和道具，新增超级进化、极巨化与超极巨化、Z 招式、太晶化详解\n4. 合并基格尔德重复形态，按世代修正牵绊变身\n5. 重设计「我的」页，支持滑动切换队伍，修复底栏模糊偶尔消失的问题",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.8.0/PokemonChampionsNative.apk",
+  "changelog": "1. 历史排行榜可直接查看对应赛季、赛制和形态的使用详情，内置 167 份榜单、16,700 条上榜记录\n2. 展示当季招式、特性、道具、性格使用率和常见队友，朱紫另含太晶属性使用率。队友按原榜排序，可继续查看同季详情\n3. 朱紫第 1～3 赛季和剑盾第 1～8 赛季缺少性格分布，页面会明确提示\n4. 「我的」换用晴空蓝玻璃队伍卡，支持左右切队、点选队员预览立绘，重新设计 AI、速度线和图鉴入口",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.9.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.8.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.8.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.9.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.9.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "9c8e6b322a4b495064cee157b6a975678d7f6aa7037dd4bba78e322aa4d4bd5d"
+  "sha256": "e6a0e571a8a50c5f0100827ff81ff29cd4f1999a9bc363b0ce6ced09eaa5aee7"
 }
