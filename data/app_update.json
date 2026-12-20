@@ -1,0 +1,13 @@
+{
+  "versionCode": 28,
+  "versionName": "2.10.0",
+  "releasedAt": "2026-12-20 22:33",
+  "force": false,
+  "changelog": "1. 速度线支持按规则、赛季和单打或双打查询，收录冠军 M-1 至 M-9、朱紫 41 季、剑盾 35 季和日月 15 个 WCS 双打榜。点选宝可梦可查看当季使用详情。\n2. 按当季讲究围巾使用率计算速度，默认筛选高于 5% 的记录，调整阈值即时生效。保留规则全图鉴。\n3. 术语图鉴新增极巨化免疫和道具判定、威力换算表、33 种超极巨招式、17 种专属 Z 招式及 239 个变化招式的 Z 效果，补充太晶化伤害与属性互动。\n4. 关联条目默认收起，移除易误解的角标，说明先制防护在单打和双打中的作用。转换招式详情显示发动条件与威力说明。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.10.0/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.10.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.10.0/PokemonChampionsNative.apk"
+  ],
+  "sha256": "afdf727ca1f4ff568443b815c87fddf86ca161cbcbb7c35f552e1748229c69b8"
+}
