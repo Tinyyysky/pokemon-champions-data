@@ -1,0 +1,13 @@
+{
+  "versionCode": 31,
+  "versionName": "2.11.2",
+  "releasedAt": "2026-12-21 15:09",
+  "force": false,
+  "changelog": "1. 排行榜切换赛季和单双打更稳，优化首页加载、滑动切页与搜索返回，避免旧数据覆盖新榜单。\n2. 宝可梦组合机支持恢复上一组，切到后台自动暂停，新增删除确认、Z 招式和已移除招式筛选，修正特殊威力显示。\n3. 图鉴支持原地切换形态，术语图鉴支持横滑切页并保留浏览位置，修正特性说明。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk"
+  ],
+  "sha256": "03cdc250e0c1be81b595741eea10114ff29bac2935f3211d9ed9320cdaf97476"
+}
