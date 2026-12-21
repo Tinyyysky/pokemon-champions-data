@@ -1,13 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "2.11.0",
-  "releasedAt": "2026-12-21 12:01",
+  "versionCode": 30,
+  "versionName": "2.11.1",
+  "releasedAt": "2026-12-21 12:37",
   "force": false,
-  "changelog": "1. 新增「宝可梦组合机」：支持属性、六维种族值（六维拼装/整只模板/完全随机）、三个特性（含完整描述）与四个招式随机组合，支持分项锁定、手动开启快速切换暂停模式，以及组合收藏管理（重命名/复制/载入，技能带属性图标）。\n2. 术语图鉴交互重构为 Bento 目录首页 + 单层专题页，补充超级进化种族值与特性互动详情，保留世代核心机制顶部切换栏并修复关联条目返回时回到顶部的滚动问题。\n3. 全应用太晶属性图标统一升级为朱紫官方正六边形星芒图标（含星晶属性），覆盖伤害计算器、历史排行榜、VGC 队伍等界面。\n4. 修复速度线从宝可梦详情返回及向下滑动时跳回顶部的滚动问题；我的页面速度线与 AI 助手入口图标更新为雷吉艾勒奇与多边兽2。",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.0/PokemonChampionsNative.apk",
+  "changelog": "1. 统一全应用 Tab 切换栏样式与动效：高度、字号及玻璃轨道完全对齐，标签可容纳时自动等宽对称铺满，切换时由单枚弹性蓝胶囊平滑滑动，并补齐术语图鉴切换过渡与多处微交互按压动效。\n2. 优化队伍详情、整队预览及 VGC 队伍详情卡片布局：特性独占首行以完整展示超级进化原特性，携带道具下移至第二行与性格左右隔开并纵向对齐。\n3. 宝可梦组合机设置新增「剔除极巨技能」开关（默认开启，过滤全部极巨与超极巨招式），设置抽屉默认完整展开，并修复此前招式池漏收常规招式的问题。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.1/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.1/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.1/PokemonChampionsNative.apk"
   ],
-  "sha256": "bee04e9805c2219dcd50e2f62d174f4cac9527e5a393d5dc03625b460f2a6f43"
+  "sha256": "fb25168c622b69901a6a05a28be005e3aa076c3d1be8fbee865d4844747e6229"
 }
