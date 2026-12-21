@@ -1,13 +1,13 @@
 {
-  "versionCode": 30,
-  "versionName": "2.11.1",
-  "releasedAt": "2026-12-21 12:37",
+  "versionCode": 31,
+  "versionName": "2.11.2",
+  "releasedAt": "2026-12-21 15:09",
   "force": false,
-  "changelog": "1. 统一全应用 Tab 切换栏样式与动效：高度、字号及玻璃轨道完全对齐，标签可容纳时自动等宽对称铺满，切换时由单枚弹性蓝胶囊平滑滑动，并补齐术语图鉴切换过渡与多处微交互按压动效。\n2. 优化队伍详情、整队预览及 VGC 队伍详情卡片布局：特性独占首行以完整展示超级进化原特性，携带道具下移至第二行与性格左右隔开并纵向对齐。\n3. 宝可梦组合机设置新增「剔除极巨技能」开关（默认开启，过滤全部极巨与超极巨招式），设置抽屉默认完整展开，并修复此前招式池漏收常规招式的问题。",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.1/PokemonChampionsNative.apk",
+  "changelog": "1. 排行榜切换赛季和单双打更稳，优化首页加载、滑动切页与搜索返回，避免旧数据覆盖新榜单。\n2. 宝可梦组合机支持恢复上一组，切到后台自动暂停，新增删除确认、Z 招式和已移除招式筛选，修正特殊威力显示。\n3. 图鉴支持原地切换形态，术语图鉴支持横滑切页并保留浏览位置，修正特性说明。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.1/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.1/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk"
   ],
-  "sha256": "fb25168c622b69901a6a05a28be005e3aa076c3d1be8fbee865d4844747e6229"
+  "sha256": "03cdc250e0c1be81b595741eea10114ff29bac2935f3211d9ed9320cdaf97476"
 }
