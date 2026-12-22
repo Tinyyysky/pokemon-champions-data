@@ -1,13 +1,13 @@
 {
-  "versionCode": 31,
-  "versionName": "2.11.2",
-  "releasedAt": "2026-12-21 15:09",
+  "versionCode": 32,
+  "versionName": "2.12.0",
+  "releasedAt": "2026-12-22 11:48",
   "force": false,
-  "changelog": "1. 排行榜切换赛季和单双打更稳，优化首页加载、滑动切页与搜索返回，避免旧数据覆盖新榜单。\n2. 宝可梦组合机支持恢复上一组，切到后台自动暂停，新增删除确认、Z 招式和已移除招式筛选，修正特殊威力显示。\n3. 图鉴支持原地切换形态，术语图鉴支持横滑切页并保留浏览位置，修正特性说明。",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk",
+  "changelog": "1. 接入全机型原生一镜到底转场动画，覆盖排行榜、全图鉴、招式/特性/道具、规则、VGC 分享队伍及我的队伍列表与详情，零回弹且卡片实底不透底。\n2. 技能、特性、道具、术语图鉴、对战规则及 VGC 分享队伍库的标签栏升级为底部悬浮液态玻璃胶囊，支持实时磨砂模糊、边缘渐隐、小白条留白与键盘自动避让。\n3. 各图鉴、规则及 VGC 队伍/赛事库顶栏集成一镜到底展开式搜索与筛选按钮，移除 VGC 队伍/赛事库右上角冗余刷新按钮。\n4. 排行榜与历史赛季的「常见队友」「优势对位」「劣势对位」改为紧凑 5 列 HOME 图标网格直接展示，放大我的队伍与 VGC 分享队伍列表的宝可梦预览图标。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.12.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.11.2/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.12.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.12.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "03cdc250e0c1be81b595741eea10114ff29bac2935f3211d9ed9320cdaf97476"
+  "sha256": "cca99a5710a39d659b3f3befb08ce4ff27797a4e33c811d874c2daf41114fb71"
 }
