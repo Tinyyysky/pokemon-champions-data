@@ -1,0 +1,13 @@
+{
+  "versionCode": 33,
+  "versionName": "2.12.1",
+  "releasedAt": "2026-12-22 13:28",
+  "force": false,
+  "changelog": "1. 重做排行榜与宝可梦详情的一镜到底动画，卡片从点击位置展开，立绘与详情同步移动。支持预测性返回的设备可拖动收回、中途取消。\n2. 将连续转场扩展到「我的」功能卡、图鉴、术语专题、对战规则、速度线、队伍库和赛事库。\n3. 优化历史榜单、常见队友和配招详情之间的逐层返回，保留列表位置。连续深跳时限制后台保留的页面数。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.12.1/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.12.1/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.12.1/PokemonChampionsNative.apk"
+  ],
+  "sha256": "a6ad15ea5f5f258b02c68551ef845f2a163bf98347f034cc49795325c2dd1ce6"
+}
