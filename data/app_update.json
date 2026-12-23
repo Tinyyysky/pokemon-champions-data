@@ -1,0 +1,13 @@
+{
+  "versionCode": 34,
+  "versionName": "2.13.0",
+  "releasedAt": "2026-12-23 10:22",
+  "force": false,
+  "changelog": "1. 升级 AI 对战助手，支持从当前榜单快速提问、核对规则和查询能力值，改善 DeepSeek 多轮工具调用与失败重试。\n2. 图鉴新增 Lv.50 单项能力值范围，移除「可被抢夺」标签。组合机快速随机时自动收起顶栏。\n3. 冠军规则新增赛季排行榜入口和 M-A 至 M-D 对战调整，区分当期更新与旧作差异。\n4. 设置中合并宝可梦、招式和道具选择范围，统一控制伤害计算器与我的队伍。旧设置任一项已放宽时沿用全世代。\n5. 增加预测性返回开关，优化转场、招式设置与界面文案，修复队伍预览中超级米立龙姿势显示错误。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.13.0/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.13.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.13.0/PokemonChampionsNative.apk"
+  ],
+  "sha256": "ab9b2fea4d0e2f8c4fbc9d074568e6cd539eb86f65eaee3b3ef521a10a28419a"
+}
