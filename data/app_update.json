@@ -1,13 +1,13 @@
 {
-  "versionCode": 34,
-  "versionName": "2.13.0",
-  "releasedAt": "2026-12-23 10:22",
+  "versionCode": 35,
+  "versionName": "2.14.0",
+  "releasedAt": "2026-12-23 20:51",
   "force": false,
-  "changelog": "1. 升级 AI 对战助手，支持从当前榜单快速提问、核对规则和查询能力值，改善 DeepSeek 多轮工具调用与失败重试。\n2. 图鉴新增 Lv.50 单项能力值范围，移除「可被抢夺」标签。组合机快速随机时自动收起顶栏。\n3. 冠军规则新增赛季排行榜入口和 M-A 至 M-D 对战调整，区分当期更新与旧作差异。\n4. 设置中合并宝可梦、招式和道具选择范围，统一控制伤害计算器与我的队伍。旧设置任一项已放宽时沿用全世代。\n5. 增加预测性返回开关，优化转场、招式设置与界面文案，修复队伍预览中超级米立龙姿势显示错误。",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.13.0/PokemonChampionsNative.apk",
+  "changelog": "1. 全世代技能池按宝可梦各形态最新登场的版本匹配，优先使用冠军招式池。已移除招式可回查移除前的学习者。\n2. 新增宝可梦反查，默认使用冠军池。支持组合招式、属性、特性、种族值范围和超级进化条件，可按种族值排序。\n3. 优化手机、平板与分屏布局，排行榜随窗口宽度调整列数，图鉴、计算器、规则与 AI 助手等页面支持宽屏分栏。\n4. 补齐 35 枚 Z 纯晶和 9 种薰香，细分道具分类，修复历史排行榜的道具图标及搜索后切页键盘未收起的问题。\n5. 优化 AI 助手的对话输入和会话切换，拦截异常工具标记并自动重试。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.14.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.13.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.13.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.14.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.14.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "ab9b2fea4d0e2f8c4fbc9d074568e6cd539eb86f65eaee3b3ef521a10a28419a"
+  "sha256": "9eba901a6651fa2d5d1d1f335469af2faab3537d1d79edac9c2eb108b4168108"
 }
