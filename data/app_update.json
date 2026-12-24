@@ -1,13 +1,13 @@
 {
-  "versionCode": 35,
-  "versionName": "2.14.0",
-  "releasedAt": "2026-12-23 20:51",
+  "versionCode": 37,
+  "versionName": "2.15.1",
+  "releasedAt": "2026-12-24 10:48",
   "force": false,
-  "changelog": "1. 全世代技能池按宝可梦各形态最新登场的版本匹配，优先使用冠军招式池。已移除招式可回查移除前的学习者。\n2. 新增宝可梦反查，默认使用冠军池。支持组合招式、属性、特性、种族值范围和超级进化条件，可按种族值排序。\n3. 优化手机、平板与分屏布局，排行榜随窗口宽度调整列数，图鉴、计算器、规则与 AI 助手等页面支持宽屏分栏。\n4. 补齐 35 枚 Z 纯晶和 9 种薰香，细分道具分类，修复历史排行榜的道具图标及搜索后切页键盘未收起的问题。\n5. 优化 AI 助手的对话输入和会话切换，拦截异常工具标记并自动重试。",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.14.0/PokemonChampionsNative.apk",
+  "changelog": "1. 常规形态、超级进化和超极巨化合并成一排，可点选或左右滑动立绘切换。\n2. 全国图鉴新增 274 种外观，可切换海兔兽东西海、玛机雅娜 500 年前的样子等形态。切换至超极巨形态后，可直接查看专属招式。\n3. 宝可梦、招式、特性和道具详情新增可展开的神奇宝贝百科资料及原文入口，修复超极巨招式链接和图片表格残留。\n4. 精简招式与特性说明，补充太晶爆发的星晶效果，可直接跳转至术语图鉴。\n5. 补充历代对战道具、图标和移除标记，更新规则 M-D 吃吼霸合体调整。\n6. 优化伤害计算器布局和招式操作反馈。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.1/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.14.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.14.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.1/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.1/PokemonChampionsNative.apk"
   ],
-  "sha256": "9eba901a6651fa2d5d1d1f335469af2faab3537d1d79edac9c2eb108b4168108"
+  "sha256": "7b86ec7938ee8acad8bb8810f3eb0084c9dac14607f408de783beb6f6166e2a4"
 }
