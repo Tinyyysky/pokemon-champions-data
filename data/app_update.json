@@ -1,13 +1,13 @@
 {
-  "versionCode": 38,
-  "versionName": "2.15.2",
-  "releasedAt": "2026-12-24 14:26",
+  "versionCode": 39,
+  "versionName": "2.16.0",
+  "releasedAt": "2026-12-24 23:00",
   "force": false,
-  "changelog": "1. 修复多形态宝可梦招式池串池问题，彻底隔离爱管侍雄/雌、武道熊师一击/连击、超能妙喵雄/雌（含超级进化）、帕底亚肯泰罗三形态、赫月月月熊、永恒之花花叶蒂、结草贵妇、鬃岩狼人及全部地区形态与地区形态进化型的招式池。\n2. 计算器、我的队伍与冠军技能池独立收录低调颤弦蝾螈，修复高调/低调形态招式与映射混淆，并补回全世代雄性飘香豚。\n3. 补齐黄昏之鬃/拂晓之翼奈克洛兹玛专属招式，分离暗黑/焰白酋雷姆与惩戒/解放胡帕专属招式，对齐一家鼠（四只家庭）冠军收录标记并修复跨形态查找回退。\n4. 启用发布包未使用依赖代码裁剪，缩小安装包体积，并在应用启动后自动清理旧版更新安装包。",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.2/PokemonChampionsNative.apk",
+  "changelog": "1. 全面升级计算器伤害分享图：接入应用图标顶栏、独立语义色场地状态条、对称攻防面板与居中属性/六边形太晶图标、完整 6 项四色能力值条（性格红加绿减 / 蓝有加点 / 黄色能力阶级）、主招式与双方全部 8 招式的物理/特殊/变化图标及基线对齐威力排版。\n2. 修复多项计算器实战机制：修复厄诡椪四面具棘藤棒属性、面具 1.2 倍增伤、锁定道具与太晶化面影辉映 +1；补全太乐巴戈斯太晶化星晶形态与晶光星群联动；超级米立龙「特级」、不挠之剑、不屈之盾、威吓、慢启动、变幻自如、自由者、复制、甘露之蜜等出场特性改为默认自动触发；化学变化气体与归零化境自动生效；修复古代活性/夸克充能/轻装等 8 项手动特性开关；为超级黑鲁加、超级席多蓝恩、超级水晶灯火灵新增超级进化继承「引火触发」开关。\n3. 全面适配超极巨化与对战系统：计算器、我的队伍与 VGC 全球赛事库（剑盾规则）同步支持超极巨立绘切换及太晶/超极巨配置，直接添加超级进化宝可梦支持编辑原特性。\n4. 升级图鉴与术语体验：宝可梦图鉴详情新增专属道具与特殊机制卡片并补全无极巨化无极汰那独立形态；统一「常规形态」与四云「化身形态」等官方称谓并补齐全部中文图鉴介绍；术语图鉴全量接入太晶/星晶、属性、道具与宝可梦图标；修复道具图鉴专属道具与超级石百科解析；修复朱紫规则 D/E 千针鱼收录并标注超级超能妙喵雄雌。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.16.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.2/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.2/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.16.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.16.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "216842dee187f7040b962d8c4f1e6299610f9c98311c9c637945be3fa7db4c14"
+  "sha256": "d9470537e09762e2bae84b5330c681c38e4568474fd2d2c8f070d85d3db57e81"
 }
