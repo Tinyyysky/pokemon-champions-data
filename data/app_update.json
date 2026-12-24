@@ -1,0 +1,13 @@
+{
+  "versionCode": 38,
+  "versionName": "2.15.2",
+  "releasedAt": "2026-12-24 14:26",
+  "force": false,
+  "changelog": "1. 修复多形态宝可梦招式池串池问题，彻底隔离爱管侍雄/雌、武道熊师一击/连击、超能妙喵雄/雌（含超级进化）、帕底亚肯泰罗三形态、赫月月月熊、永恒之花花叶蒂、结草贵妇、鬃岩狼人及全部地区形态与地区形态进化型的招式池。\n2. 计算器、我的队伍与冠军技能池独立收录低调颤弦蝾螈，修复高调/低调形态招式与映射混淆，并补回全世代雄性飘香豚。\n3. 补齐黄昏之鬃/拂晓之翼奈克洛兹玛专属招式，分离暗黑/焰白酋雷姆与惩戒/解放胡帕专属招式，对齐一家鼠（四只家庭）冠军收录标记并修复跨形态查找回退。\n4. 启用发布包未使用依赖代码裁剪，缩小安装包体积，并在应用启动后自动清理旧版更新安装包。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.2/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.2/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.15.2/PokemonChampionsNative.apk"
+  ],
+  "sha256": "216842dee187f7040b962d8c4f1e6299610f9c98311c9c637945be3fa7db4c14"
+}
