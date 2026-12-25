@@ -1,13 +1,13 @@
 {
-  "versionCode": 39,
-  "versionName": "2.16.0",
-  "releasedAt": "2026-12-24 23:00",
+  "versionCode": 40,
+  "versionName": "2.17.0",
+  "releasedAt": "2026-12-25 12:14",
   "force": false,
-  "changelog": "1. 全面升级计算器伤害分享图：接入应用图标顶栏、独立语义色场地状态条、对称攻防面板与居中属性/六边形太晶图标、完整 6 项四色能力值条（性格红加绿减 / 蓝有加点 / 黄色能力阶级）、主招式与双方全部 8 招式的物理/特殊/变化图标及基线对齐威力排版。\n2. 修复多项计算器实战机制：修复厄诡椪四面具棘藤棒属性、面具 1.2 倍增伤、锁定道具与太晶化面影辉映 +1；补全太乐巴戈斯太晶化星晶形态与晶光星群联动；超级米立龙「特级」、不挠之剑、不屈之盾、威吓、慢启动、变幻自如、自由者、复制、甘露之蜜等出场特性改为默认自动触发；化学变化气体与归零化境自动生效；修复古代活性/夸克充能/轻装等 8 项手动特性开关；为超级黑鲁加、超级席多蓝恩、超级水晶灯火灵新增超级进化继承「引火触发」开关。\n3. 全面适配超极巨化与对战系统：计算器、我的队伍与 VGC 全球赛事库（剑盾规则）同步支持超极巨立绘切换及太晶/超极巨配置，直接添加超级进化宝可梦支持编辑原特性。\n4. 升级图鉴与术语体验：宝可梦图鉴详情新增专属道具与特殊机制卡片并补全无极巨化无极汰那独立形态；统一「常规形态」与四云「化身形态」等官方称谓并补齐全部中文图鉴介绍；术语图鉴全量接入太晶/星晶、属性、道具与宝可梦图标；修复道具图鉴专属道具与超级石百科解析；修复朱紫规则 D/E 千针鱼收录并标注超级超能妙喵雄雌。",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.16.0/PokemonChampionsNative.apk",
+  "changelog": "1. 我的队伍全面升级：顶部重构为统一编辑信息卡并将添加宝可梦置顶；支持冠军与历代全部 35 套 VGC 规则切换及规则核验（覆盖宝可梦、道具、世代招式池与特殊禁限，排除图图犬全技能限制并将冠军赛季全面中文化）；新增手动租用码与可折叠队伍描述；联防盲点与打击面分析升级为特性免疫/减增伤感知（飘浮、引火、蓄水等）；整队预览与分享库道具支持点击查看详情并精简标题栏。\n2. 全图鉴与招式池进阶：宝可梦图鉴详情新增进化链展示与快捷跳转，底栏支持上一只/下一只无缝原地切换并同步修正一镜到底返回锚点；技能图鉴升级全世代多维分类并补全跨世代可学宝可梦反查。\n3. 四世代对战机制标志全量接入：全新绘制并接入超级进化、极巨化（无字极简）、太晶化（白色六芒结晶平面标）与 Z 招式（Z 手环几何标）四套官方标志，覆盖术语图鉴、查看规则（按规则 ID 精准匹配）、伤害计算器、导出分享图、应用设置与队伍编辑器；优化究极爆发与群聚变形等种族值机制描述。\n4. 云端赛季自动换季适配：客户端与云端同步脚本全面支持动态赛季发现，2027 年 1 月赛季 M-9 过渡至 M-10 及后续赛季时可自动同步新赛季排位榜单并完整保留历史赛季数据。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.17.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.16.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.16.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.17.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.17.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "d9470537e09762e2bae84b5330c681c38e4568474fd2d2c8f070d85d3db57e81"
+  "sha256": "2708a03c1e6dd23eb3bf25af8c01b5f89e3594b28a0679f954feb427edbfbf06"
 }
