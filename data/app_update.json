@@ -1,0 +1,13 @@
+{
+  "versionCode": 43,
+  "versionName": "2.20.0",
+  "releasedAt": "2026-12-26 17:21",
+  "force": false,
+  "changelog": "1. 选人与组队逻辑统一：移除设置与计算器中的「冠军池 / 全世代」切换，我的队伍与计算器的宝可梦、道具、招式及特性选择统一按当前/最新规则优先排序并标注规则外条目；新增队员编辑过渡动画与返回原位体验。\n2. 对战与图标资源升级：伤害计算器完整适配 17 个专属 Z 招式；全量升级超级进化石与 Z 纯晶高清图标并补全图标映射，修复横屏多列卡片对齐与详情切换闪烁问题。\n3. 图鉴、规则与筛选优化：招式具体数值融入原描述并统一蓝色高亮；新增二级神、悖谬、究极异兽及未最终进化筛选，招式/特性详情支持筛选排序；精简规则详情顶栏并大幅优化切换「可用宝可梦」流畅度。\n4. 底部弹窗交互重构：重写底部弹出窗口手势逻辑，彻底解决列表滑动误触收起问题，同时支持顶部下拉关闭与平滑关闭动画。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.20.0/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.20.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.20.0/PokemonChampionsNative.apk"
+  ],
+  "sha256": "dc681422934d4f6f0dd4d7a9aa099d43e1bd2da3f950de232ebe606845d6bafd"
+}
