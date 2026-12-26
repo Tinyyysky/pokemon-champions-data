@@ -1,13 +1,13 @@
 {
-  "versionCode": 41,
-  "versionName": "2.18.0",
-  "releasedAt": "2026-12-25 15:35",
+  "versionCode": 42,
+  "versionName": "2.19.0",
+  "releasedAt": "2026-12-26 11:21",
   "force": false,
-  "changelog": "1. 计算器高度自定义与算伤引擎修复：招式选择器开放全世代招式并清晰分组标注「非技能池」；Mega 与形态锁定道具（苍响剑之王、厄诡椪面具、原始回归、究极奈克洛兹玛、起源形态等）支持首次点击提示、再次点击解锁自定义；快捷配置自动拉取该宝可梦最新参战赛季的双打与单打第 1 配置（含朱紫规则 I S41 等历史赛季，且自动排除变化招式仅保留攻击招式）；修复大灾难、自然之怒、音爆、龙之怒、精神波、报恩等固定/变动威力招式显示 0 伤害的问题；修复盐腌（含水/钢 1/8 HP 与常规 1/16 HP、太晶变属性、密探斗篷与魔法防守判定）及束缚招式攻击后未自动计入后续持续伤害的问题。\n2. 排行榜与图鉴联动升级：冠军与历史赛季排名详情页新增底部「上一位 / 下一位」悬浮切换栏，左上角规则与赛季副标题支持直接点击跳转对应规则榜单；图鉴右上角排行榜入口升级为多规则赛季选择器，支持查看该宝可梦参战过的全部冠军与历代榜单；我的队伍点击宝可梦立绘改为直达图鉴详情。\n3. 我的队伍与导入体验完善：添加宝可梦时自动按当前规则使用率排序、顶部常驻当前规则常见队友推荐，并直接打开宝可梦选择列表；受击联防与贯穿检测升级为低对比度可视化联防矩阵并简化打击面标签；修复从 VGC 分享库导入朱紫等历代队伍时丢失非冠军道具（防尘护目镜、清净坠饰、密探斗篷等）、非冠军特性以及厄诡椪各面具等形态别名的问题；修正苍响剑之王等非 Mega 形态被误标为超级进化的问题。",
-  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.18.0/PokemonChampionsNative.apk",
+  "changelog": "1. 计算器与算伤体验全面打磨：新增算伤分享图预览弹窗，支持一键保存到相册与系统分享；物种与道具选择器内置「冠军池 / 全世代」筛选、常用道具与热门招式置顶、搜索空状态提示及招式分类切换自动回顶；修复切换或导入宝可梦时快捷配置残留；太晶属性改为 4 列整齐网格、场地页新增「清空场地」、性格选择增加红绿高亮并优化深色模式 OHKO 血条对比度。\n2. 我的队伍与旧规则完整适配：朱紫及之前历史规则在默认 SP 制外新增「SP / EV」切换，完整支持努力值（0~252，总和 510）与个体值（0~31，含 0 攻 / 0 速快捷预设）的 Lv.50 实数计算、Showdown EVs/IVs 导入导出及速度线联动；完善空队伍与无攻击招式盲点提示、联防矩阵超进化列头缩写与 18 属性 3 列打击覆盖网格，移除多余抗性外框；队员编辑支持「套用热门」、已在队中标记与队友推荐形态标注。\n3. 排行榜、速度线、图鉴与全局细节优化：速度线旧规则「0速」明确标为「0个体/减性格」并支持点击查看冠军与旧规则差异说明，优先收录苍响（剑之王）/ 藏玛然特（盾之王）；历史赛季详情支持上/下一位回顶、队友属性移至名次旁并统一卡片对齐、新增「代入计算器」；优化底部弹窗防误收起手势、图鉴名次索引、地区形态详情命名、进化链地区父形态提示、宝可梦百科概述精简分段与简明道具说明；修复暗黑模式弹窗状态栏配色、透明 Z 招式徽标、搜索返回清空及赛季同步递归问题。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.19.0/PokemonChampionsNative.apk",
   "mirrorUrls": [
-    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.18.0/PokemonChampionsNative.apk",
-    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.18.0/PokemonChampionsNative.apk"
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.19.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.19.0/PokemonChampionsNative.apk"
   ],
-  "sha256": "3594815d1a694530d5924d0832d9f35e8e3e69e61f1e7788e263757630bf8dfd"
+  "sha256": "d448efb40270076641b9e9bba9c21259bb22829466465a1fa7a8e5945a96d482"
 }
