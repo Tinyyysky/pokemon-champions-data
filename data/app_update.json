@@ -1,0 +1,13 @@
+{
+  "versionCode": 44,
+  "versionName": "2.21.0",
+  "releasedAt": "2026-12-27 12:16",
+  "force": false,
+  "changelog": "1. 全面升级宝可梦冠军游戏图标：全应用优先采用宝可梦冠军图标并补齐超级进化图标（保留超级米立龙三形态立绘区分），新增「图标图鉴」支持冠军普通 / 冠军闪光 / HOME 全图标按世代浏览、筛选、放大与原图保存。\n2. 历史排行榜与规则细节优化：历史赛季详情顶部与主卡片样式与冠军榜全面统一，修复阿尔宙斯与银伴战兽在历史榜与速度线中按属性切换图标和立绘的问题，精简冠军规则标题。\n3. 我的队伍快捷配置改进：队员编辑的自动填充与「套用热门」配置完整保留变化招式（计算器仍仅保留攻击招式）。\n4. 安装包瘦身与性能优化：2,056 张图标无损转为 WebP 并裁剪正式版冗余架构与资源，包体降至 49.89 MB；同步优化冷启动并发预热、连接池复用及历史榜缓存，加载与切换更流畅。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.21.0/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.21.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.21.0/PokemonChampionsNative.apk"
+  ],
+  "sha256": "581391c68ea0b466fc5d6589047b74944c2d8ea5ec798b76ee32d53531ba367b"
+}
