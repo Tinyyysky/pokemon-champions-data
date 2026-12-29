@@ -1,0 +1,13 @@
+{
+  "versionCode": 45,
+  "versionName": "2.22.0",
+  "releasedAt": "2026-12-29 13:39",
+  "force": false,
+  "changelog": "1. 伤害计算引擎全面精准化：修复可变多段招式自动段数、双打群体分摊、非冠军池经典招式词条与必暴、进化奇石、厄诡椪面具、阿尔宙斯/银伴战兽属性、蕾冠王人马一体及极巨/Z 招式转化，招式栏实时同步动态属性与威力。\n2. 队伍与 VGC 数据体验完善：补齐全世代招式/特性/道具中文与图标回退，优化旧规则 EV/IV 解析与双行个体排版，按规则自动开放太晶/超极巨配置，联防打击盲点改为严格按属性关联判定。\n3. 界面与交互细节打磨：图鉴版本切换精简为轻量点击胶囊，重排设置页分组布局，修复深色模式对比度与横屏图标放大双栏适配，并优化多处列表、返回顶部与动效细节。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.22.0/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.22.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.22.0/PokemonChampionsNative.apk"
+  ],
+  "sha256": "6bd09be04c05b1dadee7f1baaa30a2905c9e58ed3e33a9570b855e96a6a856b5"
+}
