@@ -1,0 +1,13 @@
+{
+  "versionCode": 46,
+  "versionName": "2.23.0",
+  "releasedAt": "2026-12-30 15:54",
+  "force": false,
+  "changelog": "1. 界面视觉与交互升级：全局分段切换栏去纯蓝改版，宝可梦图鉴形态栏随属性自适应淡彩磨砂；重构能力点/努力值编辑弹窗，加入细轨滑条与性格突变点标注；统一我的队伍与 VGC 赛事顶栏搜索体验。\n2. 队伍速度比较功能：新增全队速度比较独立页与单宠快捷比较弹窗，按当前规则与单双打排行榜生成速度对照，默认比较前 60 热门并支持自定义范围与顺风切换。\n3. VGC 赛事深度拓展：新增单场赛事宝可梦使用率榜、选手档案页（生涯荣誉、过往赛季战绩与常用宝可梦统计），支持点击互跳与筛选。\n4. 搜索、计算与细节优化：支持全拼搜索，修复太乐巴戈斯与厄诡椪等计算细节，统一能力点/努力值术语并优化缓存保留与 AI 对话体验。",
+  "apkUrl": "https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.23.0/PokemonChampionsNative.apk",
+  "mirrorUrls": [
+    "https://ghfast.top/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.23.0/PokemonChampionsNative.apk",
+    "https://gh-proxy.com/https://github.com/Tinyyysky/pokemon-champions-data/releases/download/v2.23.0/PokemonChampionsNative.apk"
+  ],
+  "sha256": "f29e3320139cf092095e8d6cb60178b2eb364b21e7537f58c0408facb7df181f"
+}
